@@ -1,0 +1,23 @@
+(base) G:\Ezitech Internship\task>conda activate emotion13_brats
+
+(emotion13_brats) G:\Ezitech Internship\task>python evaluate_2d.py
+2025-09-02 10:39:16,393 - INFO - NumExpr defaulting to 4 threads.
+2025-09-02 10:39:48,719 - INFO - Loaded weights from 3D model (adapted for 2D)
+G:\Ezitech Internship\task\evaluate_2d.py:14: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(MODEL_SAVE_PATH, map_location=DEVICE))
+=== PER-CLASS DICE SCORES ===
+Necrotic: 0.8941
+Edema: 0.9034
+Enhancing: 0.9105
+
+=== OVERALL DICE ===: 0.9027
+
+=== CLASSIFICATION REPORT ===
+              precision  recall  f1-score       support
+Background       0.9954  0.9961    0.9957  3.545983e+07
+Necrotic         0.9104  0.8994    0.9049  7.049570e+05
+Edema            0.9152  0.8976    0.9063  1.875646e+06
+Enhancing        0.8956  0.9272    0.9111  6.421950e+05
+accuracy         0.9884  0.9884    0.9884  9.884000e-01
+macro avg        0.9292  0.9300    0.9295  3.868262e+07
+weighted avg     0.9883  0.9884    0.9883  3.868262e+07

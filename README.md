@@ -1,5 +1,5 @@
 # Brain Tumor Segmentation Project Documentation
-
+![Brain Tumor Segmentation Result](results/image.png)
 ## 📋 Project Overview
 
 **Project Title:** Brain Tumor Segmentation from MRI Scans using Deep Learning
